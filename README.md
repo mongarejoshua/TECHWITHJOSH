@@ -42,10 +42,12 @@ npm run preview
 
 ### Netlify
 
-1. Run `npm run build`.
-2. Set the publish directory to `dist`.
-3. Add environment variables in Netlify.
-4. The included `public/_redirects` file enables SPA route fallback.
+1. In Netlify, choose **Add new site → Import an existing project** and connect the GitHub repository.
+2. Netlify reads `netlify.toml` to run `npm run build` and publish `dist`.
+3. Add the required `VITE_*` environment variables in the site's environment settings.
+4. Deploy the site. Netlify will build and deploy future pushes to the connected production branch, and create deploy previews for pull requests.
+
+The included `public/_redirects` file enables SPA route fallback for React Router routes.
 
 ### Vercel
 
