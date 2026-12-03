@@ -1,0 +1,51 @@
+export const articles = [
+  {
+    slug: 'understanding-ai-training-platforms',
+    title: 'Understanding AI Training Platforms',
+    category: 'AI Training',
+    date: 'Sample content',
+    readingTime: '5 min read',
+    excerpt: 'A practical introduction to common AI training and data annotation opportunities.',
+  },
+  {
+    slug: 'prepare-for-online-work-interviews',
+    title: 'How to Prepare for Online Work Interviews',
+    category: 'Online Work',
+    date: 'Sample content',
+    readingTime: '6 min read',
+    excerpt: 'Build confidence with preparation steps for remote work assessments and interviews.',
+  },
+  {
+    slug: 'residential-vs-datacenter-proxies',
+    title: 'Residential vs Datacenter Proxies',
+    category: 'Proxy Education',
+    date: 'Sample content',
+    readingTime: '7 min read',
+    excerpt: 'Understand the key differences, use cases and considerations for common proxy types.',
+  },
+  {
+    slug: 'best-free-software-alternatives',
+    title: 'Best Free Software Alternatives',
+    category: 'Software Alternatives',
+    date: 'Sample content',
+    readingTime: '5 min read',
+    excerpt: 'Explore free and open-source options for productivity, design and development.',
+  },
+  {
+    slug: 'building-your-first-professional-website',
+    title: 'Building Your First Professional Website',
+    category: 'Web Development',
+    date: 'Sample content',
+    readingTime: '8 min read',
+    excerpt: 'A structured overview of planning, building and maintaining a credible business website.',
+  },
+  {
+    slug: 'legitimate-online-income-opportunities',
+    title: 'Legitimate Ways to Explore Online Income Opportunities',
+    category: 'Digital Skills',
+    date: 'Sample content',
+    readingTime: '6 min read',
+    excerpt: 'Learn how to evaluate opportunities carefully without falling for unrealistic promises.',
+  },
+]
+
